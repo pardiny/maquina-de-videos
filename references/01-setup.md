@@ -27,6 +27,13 @@ Copie `templates/config.example.json` e preencha com a entrevista. Ele é a font
 
 ## 3. Dependências
 
+O instalador (`references/scripts/install.ps1` ou `install.sh`) faz tudo automaticamente:
+checa e instala Node.js, ffmpeg e git, roda `npx hyperframes skills update` (HyperFrames +
+skills oficiais `hyperframes`, `hyperframes-cli`, `hyperframes-registry`, `media-use`),
+copia os agentes e pergunta a chave ElevenLabs.
+
+Se preferir manual:
+
 | Ferramenta | Checagem | Instalação |
 |---|---|---|
 | Node.js 20+ | `node --version` | https://nodejs.org |

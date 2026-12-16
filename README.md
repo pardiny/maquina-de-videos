@@ -19,11 +19,14 @@ cria os agentes e agenda o pipeline diário.
 
 ## Requisitos
 
+O instalador cuida de quase tudo: ele checa e instala Node.js, ffmpeg e git (winget no
+Windows, brew no macOS/Linux), instala o HyperFrames com as skills oficiais, copia os
+agentes e pergunta a chave ElevenLabs. Você só precisa ter:
+
 - OpenCode com as ferramentas de automação
-- Node.js 20+ e ffmpeg
-- HyperFrames CLI (`npx hyperframes`)
-- Chave ElevenLabs (`ELEVENLABS_API_KEY`)
-- Chrome conectado ao navegador do OpenCode
+- Chrome conectado ao navegador do OpenCode (para publicar)
+- Conta no YouTube (e TikTok, se for postar lá)
+- Chave ElevenLabs (o instalador pergunta e salva na variável de ambiente)
 
 ## Instalar
 
