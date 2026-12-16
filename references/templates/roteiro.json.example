@@ -1,0 +1,15 @@
+{
+  "voice": "<ELEVENLABS_VOICE_ID>",
+  "model": "eleven_v4",
+  "speed": 1.0,
+  "stability": 0.6,
+  "similarity_boost": 0.8,
+  "style": 0.2,
+  "gap": 0.2,
+  "parts": {
+    "p1": [
+      { "id": "o01", "text": "Em 1912, o maior navio do mundo partiu com 2.207 pessoas a bordo.", "trig": { "navio": "navio" } },
+      { "id": "c1a", "text": "O Titanic levava barcos a mais do que a lei exigia. E ainda assim faltou lugar para metade.", "trig": { "barcos": "barcos" }, "pad": 0.2 }
+    ]
+  }
+}

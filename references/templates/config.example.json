@@ -1,0 +1,53 @@
+{
+  "canal": {
+    "nome": "NOME DO CANAL",
+    "handle": "@canal",
+    "idioma": "pt-BR",
+    "youtube_logado": false,
+    "tiktok_ativo": false,
+    "instagram_ativo": false
+  },
+  "tema": "histórias conhecidas com fatos curiosos",
+  "voz": {
+    "elevenlabs_voice_id": "cbaZLMqOjXT0XcuvXw4T",
+    "elevenlabs_model": "eleven_v4",
+    "estilo": "grave e calma",
+    "speed": 1.0,
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.2,
+    "use_speaker_boost": true
+  },
+  "audio": {
+    "gap_segundos": 0.2,
+    "pad_maximo_cena": 0.25,
+    "corte_silencio_db": -45,
+    "silencio_maximo": 0.5,
+    "trilha_arquivo": "assets/trilha.mp3",
+    "trilha_gain_db": -29,
+    "loudness_lufs": -16
+  },
+  "video": {
+    "formato": "1920x1080",
+    "fps": 30,
+    "duracao_documentario_min": 15,
+    "estilo_visual": "3D total",
+    "marca_na_tela": "NOME DO CANAL"
+  },
+  "programacao": {
+    "documentarios_por_dia": 1,
+    "shorts_por_dia": 2,
+    "horarios_shorts": ["12:00", "21:00"],
+    "fuso": "America/Sao_Paulo",
+    "redes": ["youtube", "tiktok"]
+  },
+  "caminhos": {
+    "workspace": "C:\\Users\\<usuario>\\Documents\\meu-canal",
+    "episodios": "episodios",
+    "saida": "saida",
+    "roteiros": "roteiros",
+    "fila": "fila",
+    "log": "producao.log"
+  },
+  "modelo_agentes": "opencode-go/deepseek-v4.1-flash"
+}
