@@ -19,9 +19,11 @@ cria os agentes e agenda o pipeline diário.
 
 ## Requisitos
 
-O instalador cuida de quase tudo: ele checa e instala Node.js, ffmpeg e git (winget no
+O instalador cuida de quase tudo, mas **pede permissão antes de cada instalação**,
+explicando o que é e por quê: ele checa e instala Node.js, ffmpeg e git (winget no
 Windows, brew no macOS/Linux), instala o HyperFrames com as skills oficiais, copia os
-agentes e pergunta a chave ElevenLabs. Você só precisa ter:
+agentes e pergunta a chave ElevenLabs. Quem não quiser responder aceite com
+`-Yes` (Windows) ou `--yes` (mac/Linux). Você só precisa ter:
 
 - OpenCode com as ferramentas de automação
 - Chrome conectado ao navegador do OpenCode (para publicar)

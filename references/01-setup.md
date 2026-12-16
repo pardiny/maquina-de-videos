@@ -27,10 +27,12 @@ Copie `templates/config.example.json` e preencha com a entrevista. Ele é a font
 
 ## 3. Dependências
 
-O instalador (`references/scripts/install.ps1` ou `install.sh`) faz tudo automaticamente:
+O instalador (`references/scripts/install.ps1` ou `install.sh`) faz tudo automaticamente,
+mas **pergunta antes de cada passo**, explicando o que instala e por quê:
 checa e instala Node.js, ffmpeg e git, roda `npx hyperframes skills update` (HyperFrames +
 skills oficiais `hyperframes`, `hyperframes-cli`, `hyperframes-registry`, `media-use`),
-copia os agentes e pergunta a chave ElevenLabs.
+copia os agentes e pergunta a chave ElevenLabs. Use `-Yes` (Windows) ou `--yes` (mac/Linux)
+só quando o cliente pedir "pode instalar tudo".
 
 Se preferir manual:
 

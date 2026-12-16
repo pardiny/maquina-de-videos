@@ -36,6 +36,19 @@ do Passo 0 é obrigatória: cada pessoa tem canal, tema, voz e redes diferentes.
 | `references/templates/` | Scripts prontos: tts.cjs, timeline.cjs, audio-build.cjs, config e agentes |
 | `references/scripts/install.ps1` / `install.sh` | Instalação da skill no OpenCode |
 
+## Permissão antes de instalar (obrigatório)
+
+O dono do canal precisa entender cada coisa que entra na máquina dele. Antes de
+qualquer instalação ou configuração, diga **o quê**, **por quê** e **o que muda**,
+e pergunte se pode:
+
+> Vou instalar o HyperFrames e as skills oficiais dele. Isso baixa o motor que
+> renderiza os vídeos em MP4 e valida o layout. Pode instalar agora? [s/N]
+
+Vale para: programas (Node, ffmpeg, git), HyperFrames, dependências npm/pip,
+copiar arquivos, criar agentes, gravar chaves de API e criar automações. Se a pessoa
+recusar, pule o passo, explique a consequência e siga com o resto.
+
 ## Passo 0 (SEMPRE PRIMEIRO) — Entrevista
 
 Antes de criar qualquer coisa, leia `references/00-entrevista.md` e faça as perguntas.
