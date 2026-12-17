@@ -32,9 +32,16 @@ agentes e pergunta a chave ElevenLabs. Quem não quiser responder aceite com
 
 ## Instalar
 
-Sem clonar nada (direto do GitHub):
+Três formas, todas sem clonar nada:
 
 ```bash
+# 1) instalar a skill (rápido, global)
+npx skills add https://github.com/pardiny/maquina-de-videos -g
+
+# 2) só gerar o prompt da skill para o agente seguir agora (sem instalar)
+npx skills use https://github.com/pardiny/maquina-de-videos
+
+# 3) instalador completo: HyperFrames, agentes, chave ElevenLabs...
 npx github:pardiny/maquina-de-videos
 # aceitar tudo de uma vez:
 npx github:pardiny/maquina-de-videos --yes
