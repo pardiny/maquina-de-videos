@@ -99,7 +99,9 @@ Agentes do estúdio:
 - `video-humor` (realizador geral: roteiro, short, edição)
 - `documentarista` (documentário longo + fotos reais + fontes)
 - `analista-canal` (lê métricas, decide o que produzir)
+- `analista-referencias` (estuda canais parecidos e mantém o guia de estilo que todos leem)
 - `conferente-video` (audita frames antes de publicar)
+- `animador-bonecos`, `criador-cenarios`, `designer-bonecos`, `sincronizador-video` (produção visual e áudio)
 
 ## Passo 4 — Criar as automações
 

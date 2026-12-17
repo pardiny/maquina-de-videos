@@ -25,14 +25,14 @@ color: "#F2C230"
 | `video-humor` | Realizador geral: short, edição, publicação, coordenação |
 | `documentarista` | Documentário longo: roteiro, fontes, fotos, produção |
 | `analista-canal` | Lê métricas e decide o que produzir (só leitura) |
+| `analista-referencias` | Analisa canais parecidos e mantém o guia de estilo vivo (`estilos\estilo-atual.md`) |
 | `conferente-video` | Audita frames antes de publicar (só reporta) |
-| `animador-bonecos` | Animação dos personagens em `scenes.js` |
+| `animador-bonecos` | Animação dos personagens em `scenes.js` (andar, correr, respirar, expressões) |
 | `criador-cenarios` | Cenários em 3 camadas |
 | `designer-bonecos` | Personagens/rig |
 | `sincronizador-video` | TTS, timeline e mix de áudio |
 
-Templates em `templates/agents/`. Copie, ajuste `model:` e o nome do canal, e reinicie
-a sessão para os agentes aparecerem.
+Todos os 9 vêm em `templates/agents/`. O instalador copia todos (e não sobrescreve os que já existem).
 
 ## Regras da equipe
 
