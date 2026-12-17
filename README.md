@@ -32,6 +32,16 @@ agentes e pergunta a chave ElevenLabs. Quem não quiser responder aceite com
 
 ## Instalar
 
+Sem clonar nada (direto do GitHub):
+
+```bash
+npx github:pardiny/maquina-de-videos
+# aceitar tudo de uma vez:
+npx github:pardiny/maquina-de-videos --yes
+```
+
+Ou clonando o repositório:
+
 ```powershell
 # Windows (PowerShell)
 git clone https://github.com/pardiny/maquina-de-videos.git

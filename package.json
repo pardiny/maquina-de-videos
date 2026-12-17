@@ -1,0 +1,24 @@
+{
+  "name": "maquina-de-videos",
+  "version": "1.0.0",
+  "description": "Estúdio de vídeo automático: documentário 3D + shorts, voz IA, YouTube e TikTok, automações diárias",
+  "type": "module",
+  "bin": {
+    "maquina-de-videos": "bin/install.mjs"
+  },
+  "files": [
+    "bin",
+    "SKILL.md",
+    "README.md",
+    "references"
+  ],
+  "keywords": ["video", "youtube", "tiktok", "automation", "elevenlabs", "hyperframes", "shorts"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pardiny/maquina-de-videos.git"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
